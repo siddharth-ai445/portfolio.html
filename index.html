@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddharth Sharma | B.Tech AI Student</title>
+<meta name="description" content="Portfolio of Siddharth Sharma, B.Tech Artificial Intelligence student at Galgotias University, learning machine learning for quantitative finance.">
+<style>
+:root{
+  --paper:#F6F7F9; --ink:#101A2E; --muted:#54607A; --line:#D9DEE8;
+  --up:#0F766E; --link:#0B57B7; --soft:#EAEEF5;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#0E1524; --ink:#E8ECF4; --muted:#9AA6BF; --line:#26324A; --up:#3CC2B2; --link:#7DB4FF; --soft:#16203A; color-scheme: dark; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:0 22px 64px}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--up);outline-offset:3px;border-radius:2px}
+.hero{padding:72px 0 28px;position:relative}
+.chart{position:absolute;inset:auto 0 0 0;width:100%;height:150px;opacity:.9;pointer-events:none}
+.chart path{fill:none;stroke:var(--up);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s ease-out .2s forwards}
+.chart .base{stroke:var(--line);stroke-width:1;stroke-dasharray:none;animation:none}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){.chart path{animation:none;stroke-dashoffset:0}}
+h1{font:700 clamp(38px,8vw,60px)/1.05 Georgia,"Times New Roman",serif;margin:0 0 14px;letter-spacing:-.01em}
+.lead{font:400 clamp(19px,3.2vw,23px)/1.45 Georgia,"Times New Roman",serif;color:var(--muted);max-width:30em;margin:0 0 150px}
+nav.links{display:flex;flex-wrap:wrap;gap:10px 22px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:8px}
+nav.links a{font-weight:600}
+section{padding:34px 0 4px}
+h2{font:700 26px/1.2 Georgia,"Times New Roman",serif;margin:0 0 14px}
+p{margin:0 0 14px;max-width:38em}
+.item{padding:18px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0;padding-top:4px}
+.item h3{font-size:18px;line-height:1.35;margin:0 0 2px}
+.meta{color:var(--muted);font-size:15px;margin:0 0 8px}
+.skills dt{font-weight:700;margin-top:10px}
+.skills dd{margin:0;color:var(--muted)}
+ul.plain{list-style:none;margin:0;padding:0}
+ul.plain li{padding:9px 0;border-top:1px solid var(--line)}
+ul.plain li:first-child{border-top:0}
+.tag{display:inline-block;background:var(--soft);border-radius:4px;padding:1px 8px;font-size:14px;color:var(--muted);margin-left:6px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1>Siddharth Sharma</h1>
+    <p class="lead">B.Tech Artificial Intelligence student at Galgotias University. I’m learning machine learning with the goal of working in quantitative finance.</p>
+    <svg class="chart" viewBox="0 0 720 150" preserveAspectRatio="none" aria-hidden="true">
+      <path class="base" d="M0 140 H720"/>
+      <path d="M0 128 L40 120 L80 126 L120 108 L160 114 L200 96 L240 102 L280 84 L320 92 L360 70 L400 78 L440 58 L480 66 L520 44 L560 52 L600 32 L640 40 L680 20 L720 12"/>
+    </svg>
+  </header>
+
+  <nav class="links" aria-label="Links">
+    <a href="https://drive.google.com/file/d/1GALaCktAIsAUIH5jxIXoRETX6u38G1-O/view?usp=drivesdk">Resume</a>
+    <a href="https://www.linkedin.com/in/siddharth-sharma-b1958a454">LinkedIn</a>
+    <a href="https://github.com/siddharth-ai445">GitHub</a>
+    <a href="mailto:SiddharthSharma4647@gmail.com">Email</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m in the first year of my B.Tech in Artificial Intelligence in Greater Noida. I like turning data into something people can use, and I’m building the maths, Python and machine learning skills needed for quantitative research and trading.</p>
+    <p>I’m looking for internships where I can learn from a team and contribute to real projects.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="item">
+      <h3>AI-Powered Family-Centred Vocational Career Guidance (Career Saathi)</h3>
+      <p class="meta">Smart India Hackathon mini project | Team Lead, Team Supernova</p>
+      <p>A platform idea that helps students and parents explore vocational careers together and connect with human counsellors. It gives answers in simple language, shows its sources, and says so when reliable data is missing. I led the team through the research, system design, database design and prototype screens.</p>
+      <p><a href="https://drive.google.com/file/d/1oUf2gV92qEEIoykdPoPIGiFtS5jNA0VF/view?usp=drivesdk">Read the project presentation</a></p>
+    </div>
+    <div class="item">
+      <h3>Weather Pattern Statistical Analysis</h3>
+      <p class="meta">MATLAB, data visualisation</p>
+      <p>Analysed weather data to study how temperature, humidity and rainfall relate to each other, and presented the regional trends with charts.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>Python, C, C++, Java, MATLAB, HTML, CSS, JavaScript</dd>
+      <dt>Tools</dt><dd>Git, GitHub, VS Code, Ubuntu Linux</dd>
+      <dt>Core areas</dt><dd>Data structures and algorithms, object-oriented programming, machine learning fundamentals</dd>
+    </dl>
+  </section>
+
+  <section id="learning">
+    <h2>Certifications and learning</h2>
+    <ul class="plain">
+      <li><a href="https://learn.microsoft.com/api/achievements/share/en-us/SiddharthSharma-7126/WQYKC8XN?sharingId=5D794DA3C8C5E23B">Uncover new data insights with AI</a> <span class="tag">Microsoft Learn</span></li>
+      <li><a href="https://learn.microsoft.com/api/achievements/share/en-us/SiddharthSharma-7126/V5PCY99M?sharingId=5D794DA3C8C5E23B">Introduction to generative AI and agents</a> <span class="tag">Microsoft Learn</span></li>
+      <li>Craft Precise Prompts for AI Models <span class="tag">IBM, in progress</span></li>
+      <li><a href="https://developers.google.com/machine-learning/crash-course">Machine Learning Crash Course</a> <span class="tag">Google, next</span></li>
+    </ul>
+    <p style="margin-top:14px"><a href="https://drive.google.com/file/d/1RaG6-m8hG7Q5724R8w6L_4_xt_O-T0zu/view?usp=drivesdk">See my roadmap to a quant career with machine learning</a></p>
+  </section>
+
+  <section id="leadership">
+    <h2>Leadership</h2>
+    <ul class="plain">
+      <li><strong>Team Leader, C-DAC industrial visit.</strong> Led a student group on a technical visit to the Sector 62, Noida facility to study high-performance computing.</li>
+      <li><strong>Wadhwani NEN Entrepreneurship Cohort.</strong> Training in venture ideation, business model validation and execution.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Greater Noida, Uttar Pradesh. Write to me at <a href="mailto:SiddharthSharma4647@gmail.com">SiddharthSharma4647@gmail.com</a>.</p>
+  </footer>
+</main>
+</body>
+</html>
